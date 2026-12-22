@@ -4,4 +4,6 @@ A collaborative team handbook for Introduction to Software Engineering and Compu
 
 ## Team Members
 
-Team Members: Musse Zemichael - contributor
+ Team Members:
+- Musse zemicheal zerga — Contributor
+- Nahom Hailu Estif — Maintainer
