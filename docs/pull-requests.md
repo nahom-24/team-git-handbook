@@ -168,3 +168,18 @@ Software engineers should respect copyright, software licenses, patents, and own
 ## 6. Conclusion
 
 Codes of ethics and professional conduct are essential in software engineering because software systems can have significant effects on individuals and society. The eight ethical principles guide engineers in their responsibilities toward the public, clients, employers, products, managers, colleagues, the profession, and themselves. Following these principles helps promote safe, reliable, fair, and trustworthy software development.
+## Applying Ethics in Real Software Development
+
+Software engineers encounter ethical decisions throughout their professional work.
+
+Some practical examples include:
+
+1. **Protecting user privacy:** Developers should collect only necessary personal information and protect it from unauthorized access.
+2. **Ensuring security:** Engineers should identify and address security weaknesses before releasing software.
+3. **Avoiding discrimination:** Software systems should be designed and tested to reduce unfair bias.
+4. **Being honest:** Professionals should communicate software limitations, defects and risks accurately.
+5. **Respecting intellectual property:** Developers should follow copyright rules and respect software licenses.
+
+## Conclusion
+
+Ethical software engineering requires more than technical ability. Professionals must consider how their decisions affect users, organizations and society. Following ethical principles helps build trustworthy and responsible software systems.
