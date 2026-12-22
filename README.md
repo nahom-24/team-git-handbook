@@ -4,4 +4,6 @@ A collaborative team handbook for Introduction to Software Engineering and Compu
 
 ## Team Members
 
-Team Members: Nahom Hailu Estif — Maintainer.
+Team Members:
+- Nahom Desalegn — Contributor
+- Nahom Hailu Estif — Maintainer
