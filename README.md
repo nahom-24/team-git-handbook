@@ -5,5 +5,7 @@ A collaborative team handbook for Introduction to Software Engineering and Compu
 ## Team Members
 
 Team Members:
-- Nahim Legesse Anb — Contributor
+Team Members:
+- Nahom Desalegn — Contributor
 - Nahom Hailu Estif — Maintainer
+- Nahim Legesse Anb — Contributor
