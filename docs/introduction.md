@@ -174,3 +174,15 @@ Human judgment, professional responsibility, and careful verification remain ess
 ## 5. Conclusion
 
 Software engineering has evolved from informal programming practices into a systematic engineering discipline. Each era introduced new methods and technologies to address challenges involving complexity, cost, quality, reliability, and collaboration. Today, AI, cloud computing, DevOps, and automation continue to transform software development. However, professional judgment and engineering principles remain necessary for producing safe, reliable, and useful software.
+
+## Challenges in Contemporary Software Engineering
+
+Modern software engineering faces several important challenges:
+
+- **Cybersecurity:** Software systems must be protected against unauthorized access, data breaches and other security threats.
+- **Scalability:** Applications should be designed to handle increasing numbers of users and larger amounts of data.
+- **Maintainability:** Software should be structured so that developers can understand, modify and improve it over time.
+- **Reliability:** Systems should perform their intended functions consistently, even when unexpected situations occur.
+- **Artificial Intelligence:** AI tools can improve development and testing, but their outputs must be reviewed to ensure correctness, security and quality.
+
+These challenges demonstrate that software engineering is not simply about writing code. It also involves designing, maintaining and improving dependable systems throughout their life cycle.
