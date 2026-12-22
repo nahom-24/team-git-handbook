@@ -4,4 +4,4 @@ A collaborative team handbook for Introduction to Software Engineering and Compu
 
 ## Team Members
 
-Team Members: Add your name and role here.
+Team Members: Nahom Desalegn-contributor
