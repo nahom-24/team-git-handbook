@@ -4,4 +4,6 @@ A collaborative team handbook for Introduction to Software Engineering and Compu
 
 ## Team Members
 
-Team Members: Mussie Alemseged Ekubay - contributor.
+Team Members:
+- Mussie Alemseged Ekubay — Contributor
+- Nahom Hailu Estif — Maintainer
